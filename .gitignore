@@ -1,0 +1,20 @@
+# Pesos do modelo
+*.pt
+
+# Datasets grandes
+dataset/
+datasets/
+*-yolov8/
+traffic-cones-*/
+
+# Runs completos do YOLO
+runs/
+
+# Checkpoints e caches
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Arquivos temporários
+.DS_Store
+Thumbs.db
